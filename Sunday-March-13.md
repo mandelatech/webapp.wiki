@@ -1,48 +1,31 @@
-<h1>Sunday March 13 2016</h1>
+
+## Tools
+* [irb](http://ruby-doc.org/stdlib-2.3.0/libdoc/irb/rdoc/IRB.html) or "interactive ruby"
 
 
-<h2> Tools </h2>
-<ul>
-<li> <a href="http://ruby-doc.org/stdlib-2.3.0/libdoc/irb/rdoc/IRB.html">irb</a> or "interactive ruby"
-</ul>
+## Reusable code 
+* [Reusable Code](https://en.wikipedia.org/wiki/Reusability) ( libraries/bundles ) in ruby are called ** gems **
+* [rubygems.org](https://rubygems.org) hosts a repository of gems
 
 
-<h2> Reusable code </h2>
-<ul>
-  <li> <a href="https://en.wikipedia.org/wiki/Reusability">Reusable code</a> ( libraries/bundles ) in ruby are called <b> gems </b>
-  <li> <a href="https://rubygems.org">rubygems.org</a> hosts a repository of gems
-</ul>
+## Dependency Management </h2>
+* Dependency management in ruby with a tool called [Bundler](http://bundler.io/)
 
 
-<h2> Dependency Management </h2>
-<ul>
-  <li> Dependency management in ruby with a tool called <a href="http://bundler.io/">Bundler</a>
-</ul>
+## Software Engineering Patterns
+* [Model-View-Controller](https://en.wikipedia.org/wiki/Model-view-controller) aka MVC
 
 
-<h2> Software Engineering Patterns </h2>
-<ul>
-<li> Model-View-Controller aka <a href="https://en.wikipedia.org/wiki/Model-view-controller">MVC</a> 
-</ul>
+## Data Structures
+* [Arrays](http://ruby-doc.org/core-2.3.0/Array.html)
 
 
-<h2> Data Structures </h2>
-<ul>
-<li> <a href="http://ruby-doc.org/core-2.3.0/Array.html">Array</a>
-</ul>
-
-<h2> Language Concepts </h2>
-<ul>
-<li> <a href="https://en.wikipedia.org/wiki/Operator_overloading">Operator Overloading</a>. We concatenated or "added" two arrays using the "+" sign. 
-</ul>
+## Language Concepts
+* [Operator Overloading](https://en.wikipedia.org/wiki/Operator_overloading) - We concatenated or "added" two arrays using the "+" sign. 
 
 
 
-<h2> Screencasts </h2>
-<p>
-<iframe width="640" height="360" src="https://www.youtube.com/embed/cIB68xTVshc" frameborder="0" allowfullscreen></iframe>
-</p>
+## Screencasts 
+[Week 2: Introducing Sinatra (YouTube)] (https://www.youtube.com/watch?v=cIB68xTVshc)
 
-<p>
-<iframe width="640" height="360" src="https://www.youtube.com/embed/pzvYXteXv6E" frameborder="0" allowfullscreen></iframe>
-</p>
+[Week 2: Introducing IRB (YouTube)] (https://www.youtube.com/watch?v=pzvYXteXv6E)
