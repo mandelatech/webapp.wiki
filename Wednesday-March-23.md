@@ -20,8 +20,8 @@ We start our application with: <br /> <i> $ rerun 'rackup -p 8000 --host mandela
 * [Wget] (https://www.gnu.org/software/wget/) is a tool for retrieving files using HTTP, HTTPS and FTP, the most widely-used Internet protocols.
 
 ## Database
-[RDBMS] (https://en.wikipedia.org/wiki/Relational_database_management_system) - Relational Database Management System ( in use since the 1970s )
-[SQLite] (https://www.sqlite.org/) is a software library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine.
+* [RDBMS] (https://en.wikipedia.org/wiki/Relational_database_management_system) - Relational Database Management System ( in use since the 1970s )
+* [SQLite] (https://www.sqlite.org/) is a software library that implements a self-contained, serverless, zero-configuration, transactional SQL database engine.
 
 ## Software Engineering
 * [OOP] (https://en.wikipedia.org/wiki/Object-oriented_programming) or Object Oriented Programming
