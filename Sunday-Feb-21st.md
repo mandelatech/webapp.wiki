@@ -1,10 +1,10 @@
 ## Unix Shell
 commands:
-* echo
-* which
-* ls
-* pwd
-* mv
+* [echo](http://man.cx/echo)echo
+* [which](http://man.cx/which)which
+* [ls](http://man.cx/ls)ls
+* [pwd](http://man.cx/pwd)pwd
+* [mv](http://man.cx/mv)mv
 concepts: redirection
 
 ## Ruby
