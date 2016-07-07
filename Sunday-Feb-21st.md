@@ -1,11 +1,11 @@
 ## Unix Shell
 commands:
-* [echo](http://man.cx/echo)echo
-* [which](http://man.cx/which)which
-* [ls](http://man.cx/ls)ls
-* [pwd](http://man.cx/pwd)pwd
-* [mv](http://man.cx/mv)mv
-concepts: redirection
+* [echo](http://man.cx/echo)
+* [which](http://man.cx/which)
+* [ls](http://man.cx/ls)
+* [pwd](http://man.cx/pwd)
+* [mv](http://man.cx/mv)
+* concepts: [redirection](https://en.wikipedia.org/wiki/Redirection_(computing))
 
 ## Ruby
 * The Ruby Programming Language
