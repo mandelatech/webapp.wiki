@@ -6,4 +6,4 @@
 * [See :method_override for POST _method hack] (http://www.sinatrarb.com/configuration.html)
 
 ## Screencast
-*
+* [Week 4: Implementing Restful Routes (via YouTube)] (https://www.youtube.com/watch?v=newh-9GXRqM)
